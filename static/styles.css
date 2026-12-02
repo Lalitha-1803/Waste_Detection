@@ -1,0 +1,127 @@
+/* ===============================
+   Waste Image Classifier - Styles
+   =============================== */
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body Styling */
+body {
+  background: linear-gradient(135deg, #c3f0ca, #87e1a8);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* Container */
+form {
+  background: #fff;
+  padding: 2.5rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 350px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+form:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+h1 {
+  font-size: 1.8rem;
+  color: #228b22;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* File Input */
+input[type="file"] {
+  display: block;
+  margin: 1rem auto;
+  padding: 10px;
+  border: 2px dashed #4CAF50;
+  border-radius: 10px;
+  background-color: #f9fff9;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+input[type="file"]:hover {
+  border-color: #228b22;
+  background-color: #eaffea;
+}
+
+/* Predict Button */
+button {
+  background: #228b22;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #1e7b1e;
+  transform: scale(1.05);
+}
+
+/* Prediction Result */
+h2 {
+  margin-top: 1.5rem;
+  background: #f0fff0;
+  padding: 10px;
+  border-radius: 10px;
+  color: #228b22;
+  font-weight: 600;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Uploaded Image Display */
+img {
+  margin-top: 1rem;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  form {
+    width: 85%;
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}

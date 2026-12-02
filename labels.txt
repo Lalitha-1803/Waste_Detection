@@ -1,0 +1,385 @@
+# Food & Kitchen
+apple
+banana
+orange
+mango
+grape
+pineapple
+strawberry
+watermelon
+carrot
+potato
+onion
+tomato
+cucumber
+lettuce
+broccoli
+cauliflower
+corn
+egg
+bread
+rice
+pizza
+burger
+sandwich
+pasta
+noodles
+cake
+cupcake
+biscuit
+cookie
+milk
+juice
+tea
+coffee
+water bottle
+soda
+can
+cup
+mug
+plate
+bowl
+spoon
+fork
+knife
+tray
+glass
+jug
+kettle
+pan
+pot
+frying pan
+cooker
+stove
+microwave
+oven
+toaster
+refrigerator
+mixer
+blender
+dish
+napkin
+lunchbox
+container
+tin
+jar
+bottle cap
+plastic cover
+grocery bag
+
+# Electronics
+cell phone
+mobile phone
+smartphone
+laptop
+computer
+desktop
+monitor
+keyboard
+mouse
+earphones
+headphones
+television
+remote
+charger
+adapter
+cable
+usb cable
+hard drive
+pen drive
+tablet
+ipad
+printer
+scanner
+camera
+speaker
+mic
+microphone
+fan
+light bulb
+tube light
+switch
+plug
+battery
+power bank
+router
+modem
+tv box
+projector
+
+# Furniture & Household
+chair
+table
+desk
+sofa
+couch
+bed
+mattress
+pillow
+blanket
+curtain
+door
+window
+mirror
+cupboard
+almirah
+shelf
+drawer
+lamp
+carpet
+mat
+rug
+clock
+calendar
+painting
+photo frame
+bucket
+basket
+dustbin
+bin
+mop
+broom
+brush
+hanger
+box
+rack
+stand
+stool
+wardrobe
+tissue box
+
+# Clothing & Accessories
+shirt
+t-shirt
+jeans
+pants
+trousers
+shorts
+skirt
+dress
+jacket
+coat
+sweater
+scarf
+cap
+hat
+gloves
+socks
+shoe
+slipper
+sandals
+tie
+belt
+handbag
+wallet
+backpack
+bag
+watch
+ring
+bracelet
+chain
+necklace
+earring
+spectacles
+sunglasses
+mask
+umbrella
+raincoat
+
+# Stationery & Office
+pen
+pencil
+eraser
+sharpener
+scale
+ruler
+compass
+protractor
+marker
+highlighter
+notebook
+diary
+book
+textbook
+paper
+chart
+sheet
+stapler
+punch
+tape
+scissors
+glue
+file
+folder
+envelope
+calculator
+ID card
+clipboard
+sticky notes
+keyboard key
+mouse pad
+
+# Outdoor & Nature
+tree
+plant
+flower
+leaf
+grass
+rock
+stone
+mountain
+river
+lake
+cloud
+sun
+moon
+star
+sky
+soil
+sand
+branch
+bush
+bird
+dog
+cat
+cow
+goat
+sheep
+horse
+elephant
+fish
+butterfly
+bee
+insect
+frog
+
+# Tools & Hardware
+hammer
+screw
+nail
+screwdriver
+wrench
+spanner
+plier
+drill
+saw
+axe
+measuring tape
+toolbox
+pipe
+wire
+rope
+cutter
+blade
+chain
+paint brush
+roller
+bucket
+can
+glue gun
+tape roll
+sandpaper
+
+# Vehicles & Transport
+car
+bus
+bike
+bicycle
+truck
+scooter
+motorcycle
+train
+aeroplane
+airplane
+boat
+ship
+helmet
+wheel
+tyre
+mirror
+brake
+seat
+headlight
+number plate
+petrol bottle
+key
+
+# Miscellaneous & Daily Use
+toothbrush
+toothpaste
+soap
+shampoo
+conditioner
+body lotion
+comb
+hairbrush
+towel
+razor
+perfume
+deodorant
+makeup
+lipstick
+nail polish
+cream
+medicine
+pill
+bandage
+mask
+sanitizer
+coin
+currency
+money
+card
+credit card
+remote
+battery cell
+lighter
+matchbox
+candle
+calendar
+gift box
+toy
+ball
+bat
+racket
+football
+basketball
+volleyball
+skipping rope
+doll
+teddy bear
+balloon
+drum
+guitar
+violin
+flute
+keyboard instrument
+music speaker
+paint bottle
+color box
+crayon
+sketch pen
+glue stick
+dust
+garbage
+trash
+plastic
+metal
+wood
+glass
+paper waste
+e-waste
+cloth waste
+food waste
+plastic bottle
+metal can
+cardboard
+carton
+wrapper
+packet
+bag cover
+shoe box
+egg shell
+leaf waste
+banana peel
+apple core

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Real-Time Waste Detection</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #75c9f8, #a5dcff);
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            color: #00334e;
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        video, img {
+            width: 92%;
+            max-width: 500px;
+            border-radius: 15px;
+            border: 4px solid #fff;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+        }
+
+        #switchBtn {
+            margin: 15px 0;
+            padding: 12px 22px;
+            font-size: 18px;
+            border: none;
+            background: #0b5ed7;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        #switchBtn:hover {
+            background: #0846a2;
+        }
+
+        #cameraName {
+            font-size: 16px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>📹 Real-Time Waste Detection</h2>
+
+    <button id="switchBtn">🔄 Switch Camera</button>
+    <div id="cameraName">Camera: Back Camera</div>
+
+    <video id="video" autoplay playsinline></video>
+    <br><br>
+    <img id="outputImage">
+
+    <script>
+        let video = document.getElementById("video");
+        let outputImage = document.getElementById("outputImage");
+
+        let currentCamera = "environment"; // default: back camera
+
+        async function startCamera() {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({
+                    video: { facingMode: currentCamera }
+                });
+
+                video.srcObject = stream;
+
+                let tracks = stream.getVideoTracks();
+                document.getElementById("cameraName").innerText =
+                    "Camera: " + (currentCamera === "environment" ? "Back Camera" : "Front Camera");
+
+                startSendingFrames();
+            } catch (e) {
+                alert("Camera Error: " + e);
+            }
+        }
+
+        document.getElementById("switchBtn").addEventListener("click", () => {
+            currentCamera = currentCamera === "environment" ? "user" : "environment";
+            startCamera();
+        });
+
+        async function startSendingFrames() {
+            const canvas = document.createElement("canvas");
+            const ctx = canvas.getContext("2d");
+
+            setInterval(async () => {
+                canvas.width = video.videoWidth;
+                canvas.height = video.videoHeight;
+
+                ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+
+                let dataURL = canvas.toDataURL("image/jpeg");
+
+                try {
+                    let res = await fetch("/detect_frame", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({ image: dataURL })
+                    });
+
+                    let data = await res.json();
+
+                    if (data.image) {
+                        outputImage.src = data.image;
+                    }
+
+                } catch (err) {
+                    console.error("Error sending frame:", err);
+                }
+
+            }, 200); // send every 200ms
+        }
+
+        startCamera();
+    </script>
+
+</body>
+</html>
